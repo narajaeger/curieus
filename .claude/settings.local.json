@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Item \"c:\\\\Users\\\\hp\\\\Downloads\\\\curieus\\\\public\\\\pdfs\\\\fisika\\\\2024.pdf\")",
+      "Bash(Select-Object Name, Length, LastWriteTime)",
+      "PowerShell($f = Get-Item \"c:\\\\Users\\\\hp\\\\Downloads\\\\curieus\\\\public\\\\pdfs\\\\fisika\\\\2024.pdf\"; Write-Host \"Name: $\\($f.Name\\), Size: $\\($f.Length\\) bytes\")"
+    ]
+  }
+}
